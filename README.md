@@ -5,7 +5,7 @@ Configuración de bash modular: un solo repo para todas las máquinas, y cada un
 ## Instalación
 
 ```bash
-git clone https://github.com/<usuario>/bashrc.d ~/.config/bash
+git clone https://github.com/Amarin38/bashrc.d ~/.config/bash
 ~/.config/bash/install.sh
 ```
 
