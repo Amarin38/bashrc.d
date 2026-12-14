@@ -1,3 +1,3 @@
 # Notebook de soporte/consultoría (pc + redes, impresoras, SMB)
-source "$BASH_CFG/perfiles/pc.sh"
-MODULOS+=(soporte)
+source "$BASH_CFG/profiles/pc.sh"
+MODULES+=(support)
