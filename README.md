@@ -190,13 +190,3 @@ Helpers disponibles en todos los módulos:
 ## Dependencias opcionales
 
 Los comandos que necesitan una herramienta fallan con un mensaje claro si no está instalada: `nmap` (`lanscan`, `portscan`), `dig` (`dnscheck`), `jq` (`api`, `json`), `zstd` (`pack`), `smbclient` (`smbls`), `lm-sensors` (`temps`), `upower` (`battery`), `nmcli` (`wifi`), `paccache` (`pkgc` en Arch). Además se usan si están: `eza`, `bat`, `fd`, `batpipe`.
-
-## Supuestos del módulo dota
-
-Revisá estos valores en `modules/dota.sh` si algo cambia:
-
-- Rutas: `/mnt/HDD/estadisticas_dota_app`, `/mnt/HDD/data_scraper_sistema`, `/mnt/HDD/estadisticas_dota_api`, `/mnt/BACKUP/postgres`.
-- Servicios del compose: `db`, `api`, `spring`. El test usa `.env.test` y `docker-compose.test.yaml`.
-- Contenedores: `estadisticas_dota_app-api-1`, `estadisticas_dota_app-spring-1`, `estadisticas_test-api-test-1`.
-- Postgres: lee `POSTGRES_USER` y `POSTGRES_DB` de las variables del contenedor `db`.
-- Servicios systemd: `carga-*.service` y `carga-*.timer`.
