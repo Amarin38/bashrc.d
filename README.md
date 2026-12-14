@@ -5,7 +5,7 @@ Configuración de bash modular y por perfiles. Cada máquina carga solo los mód
 ## Instalación
 
 ```bash
-git clone git@github.com:Amarin38/bashrc.d.git ~/.config/bash
+git clone https://github.com/Amarin38/bashrc.d.git ~/.config/bash
 ~/.config/bash/install.sh            # menú para elegir perfil
 ~/.config/bash/install.sh dota       # o directo, pasando el perfil
 exec bash
